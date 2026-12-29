@@ -28,6 +28,11 @@
    "selector": "#save"
   },
   {
+   "do": "click",
+   "selector": "#result button",
+   "say": "One button writes a message for the chemist, with the batch, the reason and the official link."
+  },
+  {
    "do": "fill",
    "say": "A chemist can paste a whole shelf, one pack on each line.",
    "selector": "#shelf",
@@ -44,9 +49,9 @@
    "selector": "#language"
   },
   {
-   "do": "wait",
+   "do": "click",
    "say": "We replayed two hundred real listings, and every saved strip was warned in the month its batch was listed. Nobody outside the project has tried it yet.",
-   "selector": "#sources"
+   "selector": "#about-title"
   }
  ]
 }

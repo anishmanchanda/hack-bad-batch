@@ -4,6 +4,8 @@ Medicines can fail a government test months after you buy them. Save the strips 
 
 **Try it:** https://anishmanchanda.github.io/hack-bad-batch/ (no account, works on a phone, English and Hindi)
 
+**Slides:** [bad-batch-slides.pdf](bad-batch-slides.pdf)
+
 Made by Anish Manchanda for Beyond Tomorrow Summit, Chapter 2 (Healthcare Technology).
 
 ## The problem
@@ -65,7 +67,7 @@ Run it with `sh run.sh`, then open http://localhost:8080. Test it with `sh test.
 - Background checks have not been tested on a real phone. Checking when the page opens has.
 - States that publish their lists elsewhere are missed, unless they also report to the national list.
 - The lists contain mistakes. We show them as published.
-- The daily update runs on GitHub. See the read dates at the bottom of the page for how fresh the lists are.
+- **The national list doesn't update by itself yet.** A daily job on GitHub refreshes Maharashtra's list, but the national site timed out from GitHub's servers when we tried. It works from a connection in India, so for now we run the collector ourselves. That list changes about once a month, and the page shows the date each list was last read.
 
 ## Similar tools
 
