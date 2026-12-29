@@ -73,17 +73,19 @@
       <p id="storage-note" class="notice" role="status" hidden></p>
       <p id="alert-note" class="attention-note" role="status" hidden></p>
       <p id="empty" data-text="empty"></p>
-      <ul id="medicines" class="medicine-list" hidden></ul>
       <div class="actions">
         <button id="add" type="button" data-text="add"></button>
         <button id="warn" class="secondary" type="button" data-text="warn" hidden></button>
       </div>
       <p id="capability" class="small" role="status"></p>
+      <ul id="medicines" class="medicine-list" hidden></ul>
     </section>
 
     <section id="result-section" aria-labelledby="result-title" hidden>
-      <h2 id="result-title" data-text="result" tabindex="-1"></h2>
-      <div id="result" aria-live="polite"></div>
+      <h2 id="result-title" data-text="result" tabindex="-1" aria-describedby="result-summary"></h2>
+      <p id="result-summary" hidden></p>
+      <p id="result-update" class="visually-hidden" role="status"></p>
+      <div id="result"></div>
     </section>
 
     <section aria-labelledby="shelf-title">
@@ -98,7 +100,8 @@
           <label for="csv" class="button secondary" data-text="csv"></label>
         </div>
       </div>
-      <div id="shelf-result" aria-live="polite"></div>
+      <p id="shelf-status" class="visually-hidden" role="status"></p>
+      <div id="shelf-result"></div>
     </section>
 
     <section aria-labelledby="demo-title">

@@ -12,11 +12,11 @@ Made by Anish Manchanda for Beyond Tomorrow Summit, Chapter 2 (Healthcare Techno
 
 India's regulators test medicines after they are on sale and publish the batches that fail. Nobody tells the people who already bought them.
 
-We read the national regulator's public list from January 2024 to November 2026: 5,293 entries. In the 5,168 with usable dates:
+We read the national regulator's public list from January 2024 to November 2026: 5,293 entries. In the 5,170 with usable dates:
 
 - half of the failed batches were listed 10 months or more after they were made
 - the middle batch still had 14 months to go before its expiry date
-- 2,900 had not expired in December 2026
+- 2,900 had not expired at the start of December 2026
 
 So one check on the day you buy isn't enough.
 
@@ -40,14 +40,16 @@ Run `node tests/marks.js`. The targets were set before the code was written.
 | Test | Target | Result |
 |---|---|---|
 | Listed batches typed as printed are found | 100% | 5,504 of 5,504 |
-| Listed batches typed with slips are found, or shown as "look again" | 98% | 999 of 1,000 (149 found, 850 look again) |
+| Listed batches typed with slips are found, or shown as "look again" | 98% | 1,000 of 1,000 (70 found, 930 look again) |
 | Same slips, plain search ignoring case | none | 39 of 1,000 |
 | A listed batch number with another medicine and maker is called failed | 0 | 0 of 500 |
 | Saved strips are warned in the month their batch is listed, replaying real lists | 200 of 200 | 200 of 200 |
 
 The first build missed two of these targets, and we fixed the matcher, not the targets. The replay test was also corrected: it had counted strips that were already on an undated list.
 
-With three other random draws, the wrong-medicine test gave 2, 1 and 0 false alarms. In total that is 3 in 2,000, each between medicines with an ingredient name in common. The slips are made by a program, not by people.
+With three other random draws, the wrong-medicine test gave 0, 1 and 0 false alarms: 1 in 2,000 overall. The slips are made by a program, not by people.
+
+A second AI review then tried to break the page. It found, for example, that one ingredient could confirm a different combination pill, and that a hand rub that failed for methanol got the mild advice. Both are fixed and have tests in `tests/review-match.test.js`. When details conflict, the page now asks you to compare the pack instead of saying "failed".
 
 ## How it works
 
@@ -67,6 +69,9 @@ Run it with `sh run.sh`, then open http://localhost:8080. Test it with `sh test.
 - Background checks have not been tested on a real phone. Checking when the page opens has.
 - States that publish their lists elsewhere are missed, unless they also report to the national list.
 - The lists contain mistakes. We show them as published.
+- Medicine names must be typed in English letters, as the lists print them.
+- Which reasons count as dangerous is our own rule. No doctor or pharmacist has checked it.
+- The page needs one visit online before it works offline.
 - **The national list doesn't update by itself yet.** A daily job on GitHub refreshes Maharashtra's list, but the national site timed out from GitHub's servers when we tried. It works from a connection in India, so for now we run the collector ourselves. That list changes about once a month, and the page shows the date each list was last read.
 
 ## Similar tools
