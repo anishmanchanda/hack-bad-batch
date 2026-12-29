@@ -1,0 +1,52 @@
+{
+ "steps": [
+  {
+   "do": "goto",
+   "say": "Medicines can fail a government test months after you buy them. Bad Batch keeps checking the strips you have at home.",
+   "text": "/"
+  },
+  {
+   "do": "click",
+   "say": "This syrup batch was made in May 2025 and listed as failed that October. Checking it on the day you bought it would have found nothing.",
+   "selector": "#demo-buttons button:nth-of-type(1)"
+  },
+  {
+   "do": "fill",
+   "say": "So you save what you have at home. This is a blood pressure medicine.",
+   "selector": "#name",
+   "text": "Telmisartan and Metoprolol"
+  },
+  {
+   "do": "fill",
+   "say": "The batch number is printed on the strip. Small letters and spaces are fine.",
+   "selector": "#batch",
+   "text": "glb 26001"
+  },
+  {
+   "do": "click",
+   "say": "This batch is on the national list. The page quotes the published reason, and says not to stop treatment on your own.",
+   "selector": "#save"
+  },
+  {
+   "do": "fill",
+   "say": "A chemist can paste a whole shelf, one pack on each line.",
+   "selector": "#shelf",
+   "text": "Coldrif, SR-13, Sresan\nCrocin 650, ABC12345, Example maker\nAmlodipine, T2506178"
+  },
+  {
+   "do": "click",
+   "say": "Only the packs that need attention come back. Nothing is uploaded.",
+   "selector": "#check-shelf"
+  },
+  {
+   "do": "click",
+   "say": "It works in Hindi, and offline. There is no account, and your medicines stay on your phone.",
+   "selector": "#language"
+  },
+  {
+   "do": "wait",
+   "say": "We replayed two hundred real listings, and every saved strip was warned in the month its batch was listed. Nobody outside the project has tried it yet.",
+   "selector": "#sources"
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#141817" media="(prefers-color-scheme: dark)">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' blob:; media-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Bad Batch</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <script src="text.js" defer></script>
+  <script src="match.js" defer></script>
+  <script src="scan.js" defer></script>
+  <script src="store.js" defer></script>
+  <script src="vendor/jsQR.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div class="masthead">
+      <h1 data-text="title"></h1>
+      <button type="button" id="language" class="secondary" data-text="language" lang="hi"></button>
+    </div>
+    <p class="intro" data-text="intro"></p>
+  </header>
+  <main>
+    <section id="add-section" aria-labelledby="add-title">
+      <h2 id="add-title" data-text="add" tabindex="-1"></h2>
+      <h3 data-text="scan"></h3>
+      <div class="actions">
+        <button id="camera" class="secondary" type="button" data-text="openCamera"></button>
+        <div class="file-choice">
+          <input type="file" id="photo" accept="image/*">
+          <label for="photo" class="button secondary" data-text="photo"></label>
+        </div>
+      </div>
+      <video id="video" muted playsinline hidden></video>
+      <p id="scan-note" role="status" class="notice" hidden></p>
+
+      <div class="type-guide">
+        <div>
+          <h3 data-text="type"></h3>
+          <p class="small" data-text="stripDrawing"></p>
+        </div>
+        <div class="strip" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+          <span data-text="stripBatch"></span>
+        </div>
+      </div>
+
+      <form id="strip-form" novalidate>
+        <label for="name" data-text="name"></label>
+        <input name="name" id="name" type="text" autocomplete="off">
+        <label for="batch" data-text="batch"></label>
+        <input name="batch" id="batch" type="text" required autocomplete="off" autocapitalize="characters" spellcheck="false">
+        <label for="maker" data-text="maker"></label>
+        <input name="maker" id="maker" type="text" autocomplete="off">
+        <label for="expiry" data-text="expiry"></label>
+        <input name="expiry" id="expiry" type="month" autocomplete="off">
+        <label for="who" data-text="who"></label>
+        <input name="who" id="who" type="text" autocomplete="off">
+        <p class="notice" id="form-note" role="status" hidden></p>
+        <button type="submit" id="save" data-text="save"></button>
+      </form>
+    </section>
+
+    <section id="medicines-section" aria-labelledby="medicines-title">
+      <h2 id="medicines-title" data-text="myMedicines"></h2>
+      <p id="list-note" class="notice" role="status" hidden></p>
+      <p id="storage-note" class="notice" role="status" hidden></p>
+      <p id="alert-note" class="attention-note" role="status" hidden></p>
+      <p id="empty" data-text="empty"></p>
+      <ul id="medicines" class="medicine-list" hidden></ul>
+      <div class="actions">
+        <button id="add" type="button" data-text="add"></button>
+        <button id="warn" class="secondary" type="button" data-text="warn" hidden></button>
+      </div>
+      <p id="capability" class="small" role="status"></p>
+    </section>
+
+    <section id="result-section" aria-labelledby="result-title" hidden>
+      <h2 id="result-title" data-text="result" tabindex="-1"></h2>
+      <div id="result" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="shelf-title">
+      <h2 id="shelf-title" data-text="shelf"></h2>
+      <p data-text="shelfHint"></p>
+      <label for="shelf" data-text="shelfInput"></label>
+      <textarea id="shelf" rows="4" spellcheck="false"></textarea>
+      <div class="actions">
+        <button id="check-shelf" type="button" data-text="shelfCheck"></button>
+        <div class="file-choice">
+          <input type="file" id="csv" accept=".csv,text/csv,text/tab-separated-values,text/plain">
+          <label for="csv" class="button secondary" data-text="csv"></label>
+        </div>
+      </div>
+      <div id="shelf-result" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="demo-title">
+      <h2 id="demo-title" data-text="demo"></h2>
+      <p data-text="demoHint"></p>
+      <div id="demo-buttons" class="actions"></div>
+      <div id="timeline" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="about-title">
+      <h2 id="about-title" data-text="about"></h2>
+      <p data-text="facts"></p>
+      <ul id="sources" class="source-list"></ul>
+      <p data-text="limits"></p>
+      <p data-text="privacy"></p>
+    </section>
+  </main>
+</body>
+</html>
