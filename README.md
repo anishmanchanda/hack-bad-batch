@@ -4,7 +4,7 @@ Medicines can fail a government test months after you buy them. Save the strips 
 
 **Try it:** https://anishmanchanda.github.io/hack-bad-batch/ (no account, works on a phone, English and Hindi)
 
-**Slides:** [bad-batch-slides.pdf](bad-batch-slides.pdf)
+**Slides:** [bad-batch-slides.pdf](bad-batch-slides.pdf) · **Video (1:11):** https://youtu.be/ig6q1fZ9WEA
 
 Made by Anish Manchanda for Beyond Tomorrow Summit, Chapter 2 (Healthcare Technology).
 
