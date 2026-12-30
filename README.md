@@ -10,6 +10,8 @@ Made by Anish Manchanda for Beyond Tomorrow Summit, Chapter 2 (Healthcare Techno
 
 ## The problem
 
+In September and October 2025, 19 child deaths in Madhya Pradesh were linked to one cough syrup, Coldrif ([NDTV](https://ndtv.com/health/news/toxic-cough-syrup-deadly-fallout-heres-how-the-health-crisis-unfolded-9416032), [WHO alert](https://www.who.int/news/item/13-10-2025-medical-product-alert-n-5-2025--substandard-(contaminated)-oral-liquid-medicines)). The poison was in batch SR-13, made in May 2025. That number was printed on the bottle, and a family had no simple way to check it. The batch reached the national list for October 2025. A monthly list is slower than an emergency alert, so this page would not replace one.
+
 India's regulators test medicines after they are on sale and publish the batches that fail. Nobody tells the people who already bought them.
 
 We read the national regulator's public list from January 2024 to November 2026: 5,293 entries. In the 5,170 with usable dates:
@@ -19,8 +21,6 @@ We read the national regulator's public list from January 2024 to November 2026:
 - 2,900 had not expired at the start of December 2026
 
 So one check on the day you buy isn't enough.
-
-One entry is Coldrif Syrup, batch SR-13, made in May 2025 and listed in October 2025. [WHO's alert](https://www.who.int/news/item/13-10-2025-medical-product-alert-n-5-2025--substandard-(contaminated)-oral-liquid-medicines) names Coldrif among the contaminated syrups reportedly given to children who died. A monthly list is slower than an emergency alert, so this page would not replace one.
 
 ## What it does
 
